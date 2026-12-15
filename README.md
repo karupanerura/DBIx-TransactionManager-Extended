@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/DBIx-TransactionManager-Extended.svg?branch=master)](https://travis-ci.org/karupanerura/DBIx-TransactionManager-Extended) [![Coverage Status](http://codecov.io/github/karupanerura/DBIx-TransactionManager-Extended/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/DBIx-TransactionManager-Extended?branch=master)
+[![Actions Status](https://github.com/karupanerura/DBIx-TransactionManager-Extended/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/DBIx-TransactionManager-Extended/actions) [![Coverage Status](http://codecov.io/github/karupanerura/DBIx-TransactionManager-Extended/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/DBIx-TransactionManager-Extended?branch=master)
 # NAME
 
 DBIx::TransactionManager::Extended - extended DBIx::TransactionManager
