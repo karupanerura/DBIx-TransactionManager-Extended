@@ -1,4 +1,4 @@
 name = "DBIx-TransactionManager-Extended"
-badges = ["travis", "codecov"]
+badges = ["github-actions/test.yml", "codecov"]
 module_maker="ModuleBuildTiny"
 
